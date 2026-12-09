@@ -19,7 +19,7 @@
 
 <a href="https://github.com/mahmoudfalous/eg-drugs"><img src="./cards/repo-eg-drugs.svg" width="100%" alt="eg-drugs: 57 GitHub stars" /></a>
 
-<a href="https://github.com/mahmoudfalous/pixel-bouquet"><img src="./cards/repo-pixel-bouquet.svg" width="100%" alt="pixel-bouquet: 6 GitHub stars" /></a>
+<a href="https://github.com/mahmoudfalous/pixel-bouquet"><img src="./cards/repo-pixel-bouquet.svg" width="100%" alt="pixel-bouquet: 7 GitHub stars" /></a>
 
 <a href="https://github.com/mahmoudfalous/wedding-invitation-"><img src="./cards/repo-wedding-invitation-.svg" width="100%" alt="wedding-invitation-: 4 GitHub stars" /></a>
 
