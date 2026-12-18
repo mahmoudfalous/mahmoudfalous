@@ -1,13 +1,6 @@
 <div align="center">
-  <img src="./cards/hero.svg" width="100%" alt="Mahmoud Mohamed. Mobile and web developer at Stockastic. Production systems, useful products and open data." />
+  <img src="./cards/hero.svg" width="100%" alt="Mahmoud Mohamed. Final-year CS student and mobile and web developer at Stockastic. Building production systems, useful products and open data." />
 </div>
-
-I'm Mahmoud, a final-year computer science student and a mobile and web developer at Stockastic. I build production systems, useful products and open data, mostly full-stack TypeScript, Node and Flutter.
-
-
-
-
-
 
 
 <img src="./cards/activity.svg" width="100%" alt="Monthly contributions, active days, current and longest streak, and busiest day. Edge months are partial." />

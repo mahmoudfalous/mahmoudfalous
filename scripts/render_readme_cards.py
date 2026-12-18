@@ -69,10 +69,10 @@ TOTAL, ACTIVE, LONGEST, CURRENT = stats()
 
 # Hero: identity and the existing repository portrait.
 b = rect(580,1,319,298,'url(#grid)',18)
-b += '<g class="in">' + text(38,42,'MAHMOUD / SOFTWARE ENGINEER',12,'mono mint')
+b += '<g class="in">' + text(38,42,'MAHMOUD / FINAL-YEAR CS STUDENT',12,'mono mint')
 b += text(36,108,'Mahmoud',53,'bold') + text(36,168,'Mohamed.',53,'bold blue')
-b += text(38,207,'Mobile & web developer at Stockastic',17)
-b += text(38,238,'Production systems. Useful products. Open data.',13,'muted')
+b += text(38,207,'Mobile & web developer at Stockastic.',17)
+b += text(38,238,'Building production systems, useful products and open data.',13,'muted')
 b += rect(38,261,8,8,MINT,4,'class="pulse"') + text(57,269,'@mahmoudfalous',12,'mono muted') + '</g>'
 b += '<g class="in" style="--delay:.25s">'
 photo = base64.b64encode((ROOT / 'assets/new.jpeg').read_bytes()).decode()
@@ -80,7 +80,7 @@ b += '<defs><clipPath id="portrait"><rect x="653" y="30" width="174" height="210
 b += f'<image x="653" y="30" width="174" height="210" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)" href="data:image/jpeg;base64,{photo}"/>'
 b += '<rect x="653" y="30" width="174" height="210" rx="20" fill="none" stroke="url(#shine)" stroke-width="2"/>' 
 b += text(664,255,'CAIRO, EGYPT',12,'mono muted') + '</g>'
-save('hero',300,b,description='Mahmoud Mohamed. Mobile and web developer at Stockastic. Cairo, Egypt.')
+save('hero',300,b,description='Mahmoud Mohamed. Final-year CS student and mobile and web developer at Stockastic. Building production systems, useful products and open data. Cairo, Egypt.')
 
 # Calendar, GitHub levels retained, counts are in accessible descriptions.
 start, end = dt.date.fromisoformat(DATA['start']), dt.date.fromisoformat(DATA['end'])
