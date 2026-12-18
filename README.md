@@ -2,6 +2,9 @@
   <img src="./cards/hero.svg" width="100%" alt="Mahmoud Mohamed. Mobile and web developer at Stockastic. Production systems, useful products and open data." />
 </div>
 
+I'm Mahmoud, a final-year computer science student and a mobile and web developer at Stockastic. I build production systems, useful products and open data, mostly full-stack TypeScript, Node and Flutter.
+
+
 
 
 
