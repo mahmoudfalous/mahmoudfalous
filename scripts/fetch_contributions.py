@@ -68,6 +68,22 @@ def main():
                    if start <= dt.date.fromisoformat(v['date']) <= end], key=lambda d: d['date'])
     if len(days) != 365 or len({d['date'] for d in days}) != 365:
         raise RuntimeError('Expected 365 distinct calendar days')
+    total = sum(d['count'] for d in days)
+    if total == 0:
+        raise RuntimeError('GitHub returned an all-zero calendar (0 contributions over 365 days). '
+                           'Keeping previous cards.')
+    previous_total = 0
+    previous_path = ROOT / 'data/contributions.json'
+    if previous_path.exists():
+        try:
+            previous_days = json.loads(previous_path.read_text()).get('days', [])
+            previous_total = sum(int(d.get('count') or 0) for d in previous_days)
+        except (ValueError, TypeError, AttributeError):
+            previous_total = 0
+    if previous_total and total < previous_total * 0.2:
+        raise RuntimeError(f'Calendar total {total:,} is implausibly low against the previous '
+                           f'{previous_total:,} (under 20%). Keeping previous cards.')
+
     payload = {'username': USER, 'source': SOURCE, 'fetched_at': dt.datetime.now(dt.timezone.utc).isoformat(),
                'start': str(start), 'end': str(end), 'days': days}
     target = ROOT / 'data/contributions.json'
